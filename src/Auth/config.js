@@ -1,7 +1,7 @@
 // const URL = 'https://etvs.alwaysdata.net/server_chagas/'
-// const URL = 'https://abogados.vercel.app/'
-const URL = 'http://localhost:3008/'
-const LOCAL_URL = '/abogados'
+const URL = 'https://abbc-nine.vercel.app/'
+// const URL = 'http://localhost:3008/'
+const LOCAL_URL = '/contamax'
 
 const name = 'JURIDICA'
 const TIEMPO_INACTIVO = 60 // MINUTOS DE TOLERANCIA ANTESDE QUE EL USUARIO VUELVA A INTERACTUAR CON EL SISTEMA YA SEA MEDIANTE MUOSE O TECLADO

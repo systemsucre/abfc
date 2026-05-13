@@ -1,0 +1,145 @@
+import {
+
+    faEye,
+    faPlus,
+    faSearch
+} from "@fortawesome/free-solid-svg-icons";
+
+import DataTable from "../components/DataTable";
+import { InputUsuarioSearch } from "../components/input/elementos";
+import { UseCustomBoletas } from "../hooks/HookCustomBoleta"; // Nombre actualizado
+import { useNavigate } from "react-router-dom";
+import { useEffect, useState } from "react";
+import { ColumnsTable } from "./columnTable";
+import { LOCAL_URL } from "../Auth/config";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+
+
+export function ListaBoleta() {
+    const navigate = useNavigate();
+    const [filtroEstado, setFiltroEstado] = useState('TODOS');
+
+
+    const {
+        boletasFiltradas, // Actualizado
+        cargando,
+        handleSearchBoleta, // Actualizado
+        listarBoletas, // Actualizado
+    } = UseCustomBoletas();
+
+    useEffect(() => {
+        listarBoletas()
+    }, []);
+
+
+    const idUsuarioActual = parseInt(localStorage.getItem('id'));
+    const dataFiltrada = boletasFiltradas.filter(b => {
+        // Si el filtro es 'MIOS', filtramos por el ID del usuario
+        if (filtroEstado === 'MIOS') {
+            return b.usuario_solicita_id === idUsuarioActual;
+        }
+        // Si el filtro es 'TODOS', pasan todas
+        if (filtroEstado === 'TODOS') return true;
+
+        // De lo contrario, filtramos por el estado numérico (1, 2, 3...)
+        return b.estado === filtroEstado;
+    });
+
+    // Contadores actualizados
+    const countSolicitados = boletasFiltradas.filter(b => b.estado === 1).length;
+    const countAprobados = boletasFiltradas.filter(b => b.estado === 2).length;
+    const countDespachados = boletasFiltradas.filter(b => b.estado === 3).length;
+    const countRechazados = boletasFiltradas.filter(b => b.estado === 4).length;
+    const mios = boletasFiltradas.filter(b => b.usuario_solicita_id === parseInt(localStorage.getItem('id'))).length;
+
+    return (
+        <>
+            <main className="container-xl mt-2" style={{maxWidth:'100%'}}>
+
+                <div className="panel-custom  rounded shadow-sm mx-2">
+                    <div className="banco-header-section mb-4">
+                        <div className="banco-title-container">
+                            <h3 className="banco-title-main">Gestión de Boletas de Gasto</h3>
+                            <p className="banco-subtitle">Administra y revisa tus solicitudes de fondos</p>
+                        </div>
+                    </div>
+                    <div className="banco-filter-row">
+                        <div className="banco-tabs-container">
+                            <div className="d-flex1  gap-2">
+                                <button
+                                    className={`banco-tab-item ${filtroEstado === 'MIOS' ? 'active' : ''}`}
+                                    onClick={() => setFiltroEstado('MIOS')}>
+                                    MIS BOLETAS <span>({mios})</span>
+                                </button>
+
+                                <button
+                                    className={`banco-tab-item ${filtroEstado === 'TODOS' ? 'active' : ''}`}
+                                    onClick={() => setFiltroEstado('TODOS')}>
+                                    MIS BOLETAS <span>({boletasFiltradas.length})</span>
+                                </button>
+
+                                <button
+                                    className={`banco-tab-item ${filtroEstado === 1 ? 'active' : ''}`}
+                                    onClick={() => setFiltroEstado(1)}>
+                                    SOLICITADOS <span>({countSolicitados})</span>
+                                </button>
+                                <button
+                                    className={`banco-tab-item ${filtroEstado === 2 ? 'active' : ''}`}
+                                    onClick={() => setFiltroEstado(2)}>
+                                    APROBADOS <span>({countAprobados})</span>
+                                </button>
+
+                                 <button
+                                    className={`banco-tab-item ${filtroEstado === 3 ? 'active' : ''}`}
+                                    onClick={() => setFiltroEstado(3)}>
+                                    DEPSPACHADOS <span>({countDespachados})</span>
+                                </button>
+
+                            </div>
+                        </div>
+
+
+                        <div className="banco-search-wrapper">
+                            <FontAwesomeIcon
+                                icon={faSearch}
+                                style={{
+                                    position: 'absolute',
+                                    left: '18px',
+                                    top: '50%',
+                                    transform: 'translateY(-50%)',
+                                    color: '#8e8e93',
+                                    zIndex: 1
+                                }}
+                            />
+                            <input
+                                name="search-boleta"
+                                placeholder="Buscar por Nro/código Boleta o solicitante "
+                                onChange={handleSearchBoleta}
+                                className="banco-input-search"
+                            />
+                        </div>
+                    </div>
+
+                    <div className="table-responsive">
+                        <DataTable
+                            columns={ColumnsTable}
+                            data={dataFiltrada}
+                            cargando={cargando}
+                            funciones={[
+                                {
+                                    boton: (id_ingreso, row) => {
+                                        navigate(`${LOCAL_URL}/detalle-boleta/${row.codigo_boleta}`);
+                                    },
+                                    className: 'btn btn-info py-1 px-3 x-small me-1 text-end',
+                                    icono: faEye,
+                                    label: 'VER BOLETA'
+                                },
+                            ]}
+                        />
+                    </div>
+                </div>
+
+            </main>
+        </>
+    );
+}

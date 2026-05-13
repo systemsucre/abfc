@@ -1,0 +1,3846 @@
+@charset "UTF-8";
+
+.fw-black {
+  font-weight: 900;
+}
+
+.btn-dark {
+  text-transform: uppercase;
+}
+
+.opacity-50 {
+  opacity: 0.5 !important;
+}
+
+
+
+.carrito {
+  background-color: transparent;
+  border: none;
+  max-width: 2rem;
+  position: relative;
+  z-index: 100;
+
+}
+
+.carrito #carrito {
+  display: none;
+  position: absolute;
+  box-shadow: 0px 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.carrito:hover #carrito {
+  display: block;
+  background-color: white;
+  padding: 10px;
+  height: fit-content;
+  min-width: 350px;
+  width: fit-content;
+  top: 100%;
+  right: 0;
+  left: unset;
+  margin-left: unset;
+  margin-right: unset;
+}
+
+#carrito img {
+  width: 30px;
+}
+
+#carrito .btn-danger {
+  font-size: 10px;
+  border-radius: 50%;
+  padding: 5px 9px;
+}
+
+#carrito .btn-dark {
+  padding: 0 2px;
+  margin: 0 3px;
+}
+
+.m-0 {
+  margin: 0 !important;
+}
+
+/*!
+ * Bootstrap  v5.2.3 (https://getbootstrap.com/)
+ * Copyright 2011-2022 The Bootstrap Authors
+ * Copyright 2011-2022 Twitter, Inc.
+ * Licensed under MIT (https://github.com/twbs/bootstrap/blob/main/LICENSE)
+ */
+:root {
+  --bs-blue: #0d6efd;
+  --bs-indigo: #6610f2;
+  --bs-purple: #6f42c1;
+  --bs-pink: #d63384;
+  --bs-red: #dc3545;
+  --bs-orange: #fd7e14;
+  --bs-yellow: #ffc107;
+  --bs-green: #198754;
+  --bs-teal: #20c997;
+  --bs-cyan: #0dcaf0;
+  --bs-black: #000;
+  --bs-white: #FFF;
+  --bs-gray: #6c757d;
+  --bs-gray-dark: #343a40;
+  --bs-gray-100: #f8f9fa;
+  --bs-gray-200: #e9ecef;
+  --bs-gray-300: #dee2e6;
+  --bs-gray-400: #ced4da;
+  --bs-gray-500: #adb5bd;
+  --bs-gray-600: #6c757d;
+  --bs-gray-700: #495057;
+  --bs-gray-800: #343a40;
+  --bs-gray-900: #212529;
+  --bs-primary: #007bff;
+  --bs-secondary: #6c757d;
+  --bs-success: #28a745;
+  --bs-info: #17a2b8;
+  --bs-warning: #ffc107;
+  --bs-danger: #dc3545;
+  --bs-light: #f4f7f9;
+  --bs-dark: #2c3e50;
+  --bs-primary-rgb: 0, 123, 255;
+  --bs-secondary-rgb: 108, 117, 125;
+  --bs-success-rgb: 40, 167, 694;
+  --bs-info-rgb: 13, 202, 240;
+  --bs-warning-rgb: 255, 193, 7;
+  --bs-danger-rgb: 220, 53, 69;
+  --bs-light-rgb: 248, 249, 250;
+  --bs-dark-rgb: 44, 62, 80;
+  --bs-white-rgb: 255, 255, 255;
+  --bs-black-rgb: 0, 0, 0;
+  --bs-body-color-rgb: 33, 37, 41;
+  --bs-body-bg-rgb: 255, 255, 255;
+  --bs-font-sans-serif: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", "Liberation Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --bs-font-monospace: SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  --bs-gradient: linear-gradient(180deg, rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0));
+  --bs-body-font-family: Outfit, sans-serif;
+  --bs-body-font-size: 1rem;
+  --bs-body-font-weight: 400;
+  --bs-body-line-height: 1.5;
+  --bs-body-color: #212529;
+  --bs-body-bg: #FFF;
+  --bs-border-width: 1px;
+  --bs-border-style: solid;
+  --bs-border-color: #dee2e6;
+  --bs-border-color-translucent: rgba(0, 0, 0, 0.175);
+  --bs-border-radius: 0.375rem;
+  --bs-border-radius-sm: 0.25rem;
+  --bs-border-radius-lg: 0.5rem;
+  --bs-border-radius-xl: 1rem;
+  --bs-border-radius-2xl: 2rem;
+  --bs-border-radius-pill: 50rem;
+  --bs-link-color: #FFF;
+  --bs-link-hover-color: #FFF;
+  --bs-code-color: #d63384;
+  --bs-highlight-bg: #fff3cd;
+
+
+
+  --hospital-blue: #007bff;
+  --hospital-blue-rgb: 0, 123, 255;
+  --clinical-bg: #f0f4f8;
+  --text-main: #2c3e50;
+  --transition-smooth: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+
+
+  /* Tipografía y Cuerpo */
+  --bs-body-font-family: 'Outfit', sans-serif;
+  --bs-body-color: #334155;
+  --bs-body-bg: var(--bs-light);
+
+  /* Efectos */
+  --bs-shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  --bs-transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+  --primary: #007bff;
+  --dark: #1e293b;
+  --light-bg: #f8fafc;
+
+  --dark-clinical: #1a2b3c;
+  /* Azul muy oscuro tipo institucional */
+  --hospital-blue: #007bff;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  :root {
+    scroll-behavior: smooth;
+  }
+}
+
+body {
+  margin: 0;
+  font-family: var(--bs-body-font-family);
+  font-size: var(--bs-body-font-size);
+  font-weight: var(--bs-body-font-weight);
+  line-height: var(--bs-body-line-height);
+  color: var(--bs-body-color);
+  text-align: var(--bs-body-text-align);
+  background-color: var(--bs-body-bg);
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+
+  /* --- FONDO OPTIMIZADO --- */
+  background-image: url("/img/fondo3.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  /* Mantiene el fondo quieto mientras el contenido sube */
+
+  /* --- AJUSTES DE SCROLL Y ALTURA --- */
+  /* overflow: hidden;  <-- ELIMINA O COMENTA ESTA LÍNEA */
+  overflow-y: auto;
+  /* Asegura que el scroll vertical aparezca si es necesario */
+
+  width: 100%;
+  min-height: 100vh;
+  /* Usa min-height en lugar de height fijo */
+  display: flex;
+  /* Opcional: ayuda a centrar el contenido del login */
+  flex-direction: column;
+}
+
+
+
+/* @media (max-width: 800px) {
+  body {
+    transform: scale(0.95);
+  }
+} */
+
+.border-status-ok {
+  border: 1px solid var(--bs-info)
+}
+
+h3,
+.h3,
+h2,
+.h2,
+h1,
+.h1 {
+  font-weight: 900;
+  color: var(--bs-primary);
+  margin-bottom: 0rem;
+  margin-top: 20px;
+}
+
+h1,
+.h1 {
+  font-size: calc(1.565rem + 3.78vw);
+}
+
+@media (min-width: 1200px) {
+
+  h1,
+  .h1 {
+    font-size: 4.4rem;
+  }
+}
+
+h2,
+.h2 {
+  font-size: calc(1.485rem + 2.82vw);
+}
+
+@media (min-width: 1200px) {
+
+  h2,
+  .h2 {
+    font-size: 3.6rem;
+  }
+}
+
+h3,
+.h3 {
+  font-size: calc(1.385rem + 1.62vw);
+}
+
+@media (min-width: 1200px) {
+
+  h3,
+  .h3 {
+    font-size: 2.6rem;
+  }
+}
+
+p {
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+.text-success {
+  color: var(--bs-success) !important;
+}
+
+.text-danger {
+  color: var(--bs-danger) !important;
+}
+
+.text-warning {
+  color: var(--bs-warning) !important;
+}
+
+.text-secondary {
+  color: var(--bs-secondary) !important;
+}
+
+@media (max-width: 600px) {
+  .text-titulos {
+    font-size: 22px;
+    padding: 5px;
+  }
+}
+
+a {
+  color: var(--bs-link-color);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--bs-link-hover-color);
+}
+
+a:not([href]):not([class]),
+a:not([href]):not([class]):hover {
+  color: inherit;
+  text-decoration: none;
+}
+
+img,
+svg {
+  vertical-align: middle;
+}
+
+table {
+  caption-side: bottom;
+  border-collapse: collapse;
+}
+
+th {
+  text-align: inherit;
+  text-align: -webkit-match-parent;
+}
+
+thead,
+tbody,
+tr,
+td,
+th {
+  border-color: inherit;
+  border-style: solid;
+  border-width: 0;
+}
+
+button {
+  border-radius: 0;
+}
+
+.mb-4 {
+  margin-bottom: 1.5rem;
+}
+
+button:focus:not(:focus-visible) {
+  outline: 0;
+}
+
+
+button {
+  margin: 0;
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+button {
+  text-transform: none;
+}
+
+button,
+[type=button] {
+  -webkit-appearance: button;
+}
+
+button:not(:disabled),
+[type=button]:not(:disabled) {
+  cursor: pointer;
+}
+
+::-moz-focus-inner {
+  padding: 0;
+  border-style: none;
+}
+
+::-webkit-datetime-edit-fields-wrapper,
+::-webkit-datetime-edit-text,
+::-webkit-datetime-edit-minute,
+::-webkit-datetime-edit-hour-field,
+::-webkit-datetime-edit-day-field,
+::-webkit-datetime-edit-month-field,
+::-webkit-datetime-edit-year-field {
+  padding: 0;
+}
+
+::-webkit-inner-spin-button {
+  height: auto;
+}
+
+/* rtl:raw:
+[type="tel"],
+[type="url"],
+[type="email"],
+[type="number"] {
+  direction: ltr;
+}
+*/
+::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+
+::-webkit-color-swatch-wrapper {
+  padding: 0;
+}
+
+::file-selector-button {
+  font: inherit;
+  -webkit-appearance: button;
+}
+
+.display-2 {
+  font-size: calc(1.575rem + 3.9vw);
+  font-weight: 300;
+  line-height: 1.2;
+}
+
+@media (min-width: 1200px) {
+  .display-2 {
+    font-size: 4.5rem;
+  }
+}
+
+.img-fluid {
+  max-width: 100%;
+  height: auto;
+}
+
+
+.container-xl {
+  --bs-gutter-x: 1.5rem;
+  --bs-gutter-y: 0;
+  width: 100%;
+  /* padding-right: calc(var(--bs-gutter-x) * 0.5);
+  padding-left: calc(var(--bs-gutter-x) * 0.5); */
+  margin-right: auto;
+  margin-left: auto;
+  padding-top: 6rem;
+}
+
+@media (max-width: 500px) {
+  .container-xl {
+
+    padding-right: 0;
+    padding-left: 0;
+
+  }
+}
+
+@media (min-width: 1200px) {
+  .container-xl {
+    max-width: 1140px;
+  }
+}
+
+@media (min-width: 1400px) {
+  .container-xl {
+    max-width: 1320px;
+  }
+}
+
+.row {
+  --bs-gutter-x: 1.5rem;
+  --bs-gutter-y: 0;
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: calc(-1 * var(--bs-gutter-y));
+  margin-right: calc(-0.5 * var(--bs-gutter-x));
+  margin-left: calc(-0.5 * var(--bs-gutter-x));
+}
+
+.row>* {
+  flex-shrink: 0;
+  width: 100%;
+  max-width: 100%;
+  padding-right: calc(var(--bs-gutter-x) * 0.5);
+  padding-left: calc(var(--bs-gutter-x) * 0.5);
+  margin-top: var(--bs-gutter-y);
+}
+
+.col-6 {
+  flex: 0 0 auto;
+  width: 50%;
+}
+
+.col-12 {
+  flex: 0 0 auto;
+  width: 100%;
+}
+
+
+
+
+
+.col-4 {
+  flex: 0 0 auto;
+  width: 33.33333333%;
+}
+
+.col-8 {
+  flex: 0 0 auto;
+  width: 66.66666667%;
+}
+
+@media (min-width: 576px) {
+  .col-sm-4 {
+    flex: 0 0 auto;
+    width: 33.3333333%;
+  }
+
+  .col-sm-3 {
+    flex: 0 0 auto;
+    width: 25%;
+  }
+
+  .col-sm-6 {
+    flex: 0 0 auto;
+    width: 50%;
+  }
+
+  .col-sm-12 {
+    flex: 0 0 auto;
+    width: 100%;
+  }
+}
+
+@media (min-width: 768px) {
+  .col-md-4 {
+    flex: 0 0 auto;
+    width: 33.3333333%;
+  }
+
+  .col-md-3 {
+    flex: 0 0 auto;
+    width: 25%;
+  }
+
+  .col-md-2 {
+    flex: 0 0 auto;
+    width: 16.666%;
+  }
+
+  .col-md-6 {
+    flex: 0 0 auto;
+    width: 50%;
+  }
+
+  .col-md-10 {
+    flex: 0 0 auto;
+    width: 83.33333%;
+  }
+
+  .col-md-12 {
+    flex: 0 0 auto;
+    width: 100%;
+  }
+}
+
+@media (min-width: 992px) {
+  .col-lg-4 {
+    flex: 0 0 auto;
+    width: 33.33333333%;
+  }
+
+  .col-lg-7 {
+    flex: 0 0 auto;
+    width: 58.33333%;
+  }
+
+  .col-lg-12 {
+    flex: 0 0 auto;
+    width: 100%;
+  }
+}
+
+@media (min-width: 1300px) {
+  .col-lg-4 {
+    flex: 0 0 auto;
+    width: 33.33333333%;
+  }
+
+  .col-lg-7 {
+    flex: 0 0 auto;
+    width: 58.33333%;
+  }
+
+  .col-xl-6 {
+    flex: 0 0 auto;
+    width: 50%;
+  }
+
+  .col-xl-6 {
+    flex: 0 0 auto;
+    width: 50%;
+  }
+
+  /* 
+  .col-xl-4 {
+    flex: 0 0 auto;
+    width: 33.3333333%;
+  } */
+
+  .col-xl-8 {
+    flex: 0 0 auto;
+    width: 66.66666667%;
+  }
+
+}
+
+.table {
+  --bs-table-color: var(--bs-body-color);
+  --bs-table-bg: transparent;
+  --bs-table-border-color: var(--bs-border-color);
+  --bs-table-accent-bg: transparent;
+  --bs-table-striped-color: var(--bs-body-color);
+  --bs-table-striped-bg: rgba(0, 0, 0, 0.05);
+  --bs-table-active-color: var(--bs-body-color);
+  --bs-table-active-bg: rgba(0, 0, 0, 0.1);
+  --bs-table-hover-color: var(--bs-body-color);
+  --bs-table-hover-bg: rgba(0, 0, 0, 0.075);
+  width: 100%;
+  margin-bottom: 1rem;
+  color: var(--bs-table-color);
+  vertical-align: top;
+  border-color: var(--bs-table-border-color);
+}
+
+.table> :not(caption)>*>* {
+  padding: 0.5rem 0.5rem;
+  background-color: var(--bs-table-bg);
+  border-bottom-width: 1px;
+  box-shadow: inset 0 0 0 9999px var(--bs-table-accent-bg);
+}
+
+.table>tbody {
+  vertical-align: inherit;
+}
+
+.table>thead {
+  vertical-align: bottom;
+}
+
+.btn {
+  --bs-btn-padding-x: 0.75rem;
+  --bs-btn-padding-y: 0.375rem;
+  --bs-btn-font-family: ;
+  --bs-btn-font-size: 1rem;
+  --bs-btn-font-weight: 900;
+  --bs-btn-line-height: 1.5;
+  --bs-btn-color: #212529;
+  --bs-btn-bg: transparent;
+  --bs-btn-border-width: 1px;
+  --bs-btn-border-color: transparent;
+  --bs-btn-border-radius: 0;
+  --bs-btn-hover-border-color: transparent;
+  --bs-btn-box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.15), 0 1px 1px rgba(0, 0, 0, 0.075);
+  --bs-btn-disabled-opacity: 0.65;
+  --bs-btn-focus-box-shadow: 0 0 0 0.25rem rgba(var(--bs-btn-focus-shadow-rgb), .5);
+  display: inline-block;
+  padding: var(--bs-btn-padding-y) var(--bs-btn-padding-x);
+  font-family: var(--bs-btn-font-family);
+  font-size: var(--bs-btn-font-size);
+  font-weight: var(--bs-btn-font-weight);
+  line-height: var(--bs-btn-line-height);
+  color: var(--bs-btn-color);
+  text-align: center;
+  vertical-align: middle;
+  cursor: pointer;
+  user-select: none;
+  border: var(--bs-btn-border-width) solid var(--bs-btn-border-color);
+  border-radius: var(--bs-btn-border-radius);
+  background-color: var(--bs-btn-bg);
+  border-radius: 10px;
+
+  transition: var(--bs-transition);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn {
+    transition: none;
+  }
+}
+
+@media (max-width: 700px) {
+  .d-flex1 .btn {
+    padding: 5px;
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 500px) {
+  .d-flex1 .btn {
+    padding: 3px;
+    font-size: 8px;
+  }
+}
+
+
+@media (max-width: 400px) {
+  .d-flex1 .btn {
+    padding: 3px;
+    font-size: 8px;
+  }
+}
+
+.btn:hover {
+  color: var(--bs-btn-hover-color);
+  background-color: var(--bs-btn-hover-bg);
+  border-color: var(--bs-btn-hover-border-color);
+}
+
+.btn:focus-visible {
+  color: var(--bs-btn-hover-color);
+  background-color: var(--bs-btn-hover-bg);
+  border-color: var(--bs-btn-hover-border-color);
+  outline: 0;
+  box-shadow: var(--bs-btn-focus-box-shadow);
+}
+
+:not(.btn-check)+.btn:active,
+.btn:first-child:active {
+  color: var(--bs-btn-active-color);
+  background-color: var(--bs-btn-active-bg);
+  border-color: var(--bs-btn-active-border-color);
+}
+
+:not(.btn-check)+.btn:active:focus-visible,
+.btn:first-child:active:focus-visible {
+  box-shadow: var(--bs-btn-focus-box-shadow);
+}
+
+.btn:disabled {
+  color: var(--bs-btn-disabled-color);
+  pointer-events: none;
+  background-color: var(--bs-btn-disabled-bg);
+  border-color: var(--bs-btn-disabled-border-color);
+  opacity: var(--bs-btn-disabled-opacity);
+}
+
+.btn-link {
+  font-weight: 400;
+  color: #0d6efd;
+  /* Azul estándar de Bootstrap */
+  text-decoration: underline;
+  background-color: transparent;
+  border: none;
+  padding: 0;
+  /* Útil si lo usas dentro de tablas como en tu caso */
+}
+
+.btn-link:hover {
+  color: #0a58ca;
+  /* Un azul más oscuro */
+  text-decoration: underline;
+}
+
+.btn-link:focus {
+  text-decoration: underline;
+  box-shadow: none;
+}
+
+.btn-link:disabled {
+  color: #6c757d;
+  pointer-events: none;
+  text-decoration: none;
+}
+
+.btn-danger {
+  --bs-btn-color: #FFF;
+  --bs-btn-bg: #dc3545;
+  --bs-btn-border-color: #dc3545;
+  --bs-btn-hover-color: #FFF;
+  --bs-btn-hover-bg: #bb2d3b;
+  --bs-btn-hover-border-color: #b02a37;
+  --bs-btn-focus-shadow-rgb: 225, 83, 97;
+  --bs-btn-active-color: #FFF;
+  --bs-btn-active-bg: #b02a37;
+  --bs-btn-active-border-color: #a52834;
+  --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+  --bs-btn-disabled-color: #FFF;
+  --bs-btn-disabled-bg: #dc3545;
+  --bs-btn-disabled-border-color: #dc3545;
+}
+
+.btn-warning {
+  --bs-btn-color: #000;
+  /* El texto en warning debe ser negro para contraste */
+  --bs-btn-bg: #ffc107;
+  /* Amarillo estándar */
+  --bs-btn-border-color: #ffc107;
+  --bs-btn-hover-color: #000;
+  --bs-btn-hover-bg: #ffca2c;
+  /* Un amarillo un poco más claro o vibrante */
+  --bs-btn-hover-border-color: #ffc720;
+  --bs-btn-focus-shadow-rgb: 217, 164, 6;
+  --bs-btn-active-color: #000;
+  --bs-btn-active-bg: #ffcd39;
+  --bs-btn-active-border-color: #ffc720;
+  --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+  --bs-btn-disabled-color: #000;
+  --bs-btn-disabled-bg: #ffc107;
+  --bs-btn-disabled-border-color: #ffc107;
+}
+
+.btn-secondary {
+  --bs-btn-color: #FFF;
+  --bs-btn-bg: #6c757d;
+  --bs-btn-border-color: #6c757d;
+  --bs-btn-hover-color: #FFF;
+  --bs-btn-hover-bg: #5c636a;
+  --bs-btn-hover-border-color: #565e64;
+  --bs-btn-focus-shadow-rgb: 130, 138, 145;
+  --bs-btn-active-color: #FFF;
+  --bs-btn-active-bg: #565e64;
+  --bs-btn-active-border-color: #51585e;
+  --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+  --bs-btn-disabled-color: #FFF;
+  --bs-btn-disabled-bg: #6c757d;
+  --bs-btn-disabled-border-color: #6c757d;
+}
+
+.btn-blue-facebook {
+  --bs-btn-color: #fff;
+  /* Texto blanco para mejor contraste */
+  --bs-btn-bg: #1877f2;
+  /* Azul oficial de Facebook */
+  --bs-btn-border-color: #1877f2;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #166fe5;
+  /* Un tono más oscuro para el hover */
+  --bs-btn-hover-border-color: #1565d8;
+  --bs-btn-focus-shadow-rgb: 60, 138, 248;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #1464cc;
+  --bs-btn-active-border-color: #135cb0;
+  --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+  --bs-btn-disabled-color: #fff;
+  --bs-btn-disabled-bg: #1877f2;
+  --bs-btn-disabled-border-color: #1877f2;
+  font-weight: 600;
+  /* Estilo típico de los botones de FB */
+}
+
+
+.btn-info {
+  --bs-btn-color: #000;
+  --bs-btn-bg: #0dcaf0;
+  --bs-btn-border-color: #0dcaf0;
+  --bs-btn-hover-color: #000;
+  --bs-btn-hover-bg: #31d2f2;
+  --bs-btn-hover-border-color: #25cff2;
+  --bs-btn-focus-shadow-rgb: 11, 172, 204;
+  --bs-btn-active-color: #000;
+  --bs-btn-active-bg: #3dd5f3;
+  --bs-btn-active-border-color: #25cff2;
+  --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+  --bs-btn-disabled-color: #000;
+  --bs-btn-disabled-bg: #0dcaf0;
+  --bs-btn-disabled-border-color: #0dcaf0;
+}
+
+
+.btn-pdf {
+  --bs-btn-color: #FFF;
+  --bs-btn-bg: #dc3545;
+  --bs-btn-border-color: #dc3545;
+  --bs-btn-hover-color: #FFF;
+  --bs-btn-hover-bg: #bb2d3b;
+  --bs-btn-hover-border-color: #b02a37;
+  --bs-btn-focus-shadow-rgb: 225, 83, 97;
+  --bs-btn-active-color: #FFF;
+  --bs-btn-active-bg: #b02a37;
+  --bs-btn-active-border-color: #a52834;
+  --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+  --bs-btn-disabled-color: #FFF;
+  --bs-btn-disabled-bg: #dc3545;
+  --bs-btn-disabled-border-color: #dc3545;
+  color: #dc3545;
+  background-color: white;
+}
+
+
+.btn-success {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: #198754;
+  --bs-btn-border-color: #198754;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #157347;
+  --bs-btn-hover-border-color: #146c43;
+  --bs-btn-focus-shadow-rgb: 60, 153, 110;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #146c43;
+  --bs-btn-active-border-color: #13653f;
+  --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+  --bs-btn-disabled-color: #fff;
+  --bs-btn-disabled-bg: #198754;
+  --bs-btn-disabled-border-color: #198754;
+  /* border-radius: 4px; */
+
+}
+
+.btn-dark {
+  --bs-btn-color: #FFF;
+  --bs-btn-bg: #262626;
+  --bs-btn-border-color: #262626;
+  --bs-btn-hover-color: #FFF;
+  --bs-btn-hover-bg: #474747;
+  --bs-btn-hover-border-color: #3c3c3c;
+  --bs-btn-focus-shadow-rgb: 71, 71, 71;
+  --bs-btn-active-color: #FFF;
+  --bs-btn-active-bg: #515151;
+  --bs-btn-active-border-color: #3c3c3c;
+  --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+  --bs-btn-disabled-color: #FFF;
+  --bs-btn-disabled-bg: #262626;
+  --bs-btn-disabled-border-color: #262626;
+  border-radius: 5px;
+}
+
+.btn-dark:hover {
+  background-color: #1a252f;
+  transform: translateY(-2px);
+  box-shadow: var(--bs-shadow-md);
+}
+
+.contenedor-boton {
+  display: flex;
+  align-items: end;
+  flex-direction: column-reverse;
+}
+
+.nav {
+  --bs-nav-link-padding-x: 1rem;
+  --bs-nav-link-padding-y: 0.5rem;
+  --bs-nav-link-font-weight: ;
+  --bs-nav-link-color: var(--bs-link-color);
+  --bs-nav-link-hover-color: var(--bs-link-hover-color);
+  --bs-nav-link-disabled-color: #6c757d;
+  display: flex;
+  flex-wrap: wrap;
+  padding-left: 0;
+  margin-bottom: 0;
+  list-style: none;
+}
+
+@keyframes progress-bar-stripes {
+  0% {
+    background-position-x: 1rem;
+  }
+}
+
+/* Agrega estas clases a tu index.css */
+.text-titulos {
+  letter-spacing: -0.5px;
+  color: white;
+}
+
+.codigo-boleta {
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-family: 'Courier New', Courier, monospace;
+
+}
+
+.ls-1 {
+  letter-spacing: 1px;
+}
+
+@keyframes spinner-border {
+  to {
+    transform: rotate(360deg)
+      /* rtl:ignore */
+    ;
+  }
+}
+
+/* Estilo pro para el botón de añadir */
+.btn-add-gasto {
+  border-style: dashed !important;
+  /* Estilo contable/formulario */
+  border-width: 2px !important;
+  transition: all 0.3s ease;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.btn-add-gasto:hover {
+  background-color: #f0f7ff !important;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 6px rgba(0, 123, 255, 0.1);
+}
+
+/* Ajuste de orden para móviles */
+@media (max-width: 767.98px) {
+  .flex-column-mobile {
+    flex-direction: column !important;
+  }
+
+  .order-first-mobile {
+    order: -1 !important;
+    /* Fuerza al total a estar arriba */
+    width: 100%;
+    text-align: center;
+    padding-bottom: 1rem;
+  }
+}
+
+/* Por defecto es columna (Móvil) */
+.flex-column-custom {
+  display: flex !important;
+  flex-direction: column !important;
+}
+
+/* A partir de 768px se convierte en fila (Tablet/PC) */
+@media (min-width: 768px) {
+  .flex-md-row-custom {
+    flex-direction: row !important;
+  }
+}
+
+/* Clase para empujar el total arriba en móvil */
+@media (max-width: 767.98px) {
+  .order-first-sm {
+    order: -1 !important;
+  }
+}
+
+@keyframes spinner-grow {
+  0% {
+    transform: scale(0);
+  }
+
+  50% {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes placeholder-glow {
+  50% {
+    opacity: 0.2;
+  }
+}
+
+@keyframes placeholder-wave {
+  100% {
+    mask-position: -200% 0%;
+  }
+}
+
+.d-flex {
+  display: flex !important;
+}
+
+.w-100 {
+  width: 100% !important;
+}
+
+.justify-content-end {
+  justify-content: flex-end !important;
+}
+
+.justify-content-center {
+  justify-content: center !important;
+}
+
+.align-items-start {
+  align-items: flex-start !important;
+}
+
+.align-items-center {
+  align-items: center !important;
+}
+
+.my-4 {
+  margin-top: 1.5rem !important;
+  margin-bottom: 1.5rem !important;
+}
+
+.mt-3 {
+  margin-top: 1rem !important;
+}
+
+.ml-2 {
+  margin-right: 15px;
+}
+
+.mt-4 {
+  margin-top: 1.5rem !important;
+}
+
+.mt-5 {
+  margin-top: 3rem !important;
+}
+
+.p-2 {
+  padding: 0.5rem !important;
+}
+
+.p-3 {
+  padding: 1rem !important;
+}
+
+.pr-0 {
+  padding-right: 0 !important;
+}
+
+.pl-0 {
+  padding-left: 0 !important;
+}
+
+.px-5 {
+  padding-right: 3rem !important;
+  padding-left: 3rem !important;
+}
+
+.py-2 {
+  padding-top: 0.5rem !important;
+  padding-bottom: 0.5rem !important;
+}
+
+.py-5 {
+  padding-top: 3rem !important;
+  padding-bottom: 3rem !important;
+}
+
+.pt-5 {
+  padding-top: 3rem !important;
+}
+
+.gap-4 {
+  gap: 1.5rem !important;
+}
+
+.fs-1 {
+  font-size: calc(1.565rem + 3.78vw) !important;
+}
+
+.fs-3 {
+  font-size: calc(1.385rem + 1.62vw) !important;
+}
+
+.fs-4 {
+  font-size: calc(1.275rem + 0.3vw) !important;
+}
+
+.fs-5 {
+  font-size: 1.25rem !important;
+}
+
+.fw-bold {
+  font-weight: 700 !important;
+}
+
+.text-end {
+  text-align: right !important;
+}
+
+.text-center {
+  text-align: center !important;
+}
+
+.text-uppercase {
+  text-transform: uppercase !important;
+}
+
+/* rtl:begin:remove */
+
+/* rtl:end:remove */
+.text-primary {
+  --bs-text-opacity: 1;
+  color: rgba(var(--bs-primary-rgb), var(--bs-text-opacity)) !important;
+}
+
+.text-black {
+  --bs-text-opacity: 1;
+  color: rgba(var(--bs-black-rgb), var(--bs-text-opacity)) !important;
+}
+
+.text-white {
+  --bs-text-opacity: 1;
+  color: rgba(var(--bs-white-rgb), var(--bs-text-opacity)) !important;
+}
+
+.bg-primary {
+  --bs-bg-opacity: 1;
+  background-color: var(--bs-primary, var(--bs-bg-opacity)) !important;
+}
+
+.bg-success {
+  --bs-bg-opacity: 1;
+  background-color: var(--bs-success, var(--bs-bg-opacity)) !important;
+}
+
+.bg-secondary {
+  --bs-bg-opacity: 1;
+  background-color: var(--bs-secondary, var(--bs-bg-opacity)) !important;
+}
+
+.bg-warning {
+  --bs-bg-opacity: 1;
+  background-color: var(--bs-warning, var(--bs-bg-opacity)) !important;
+}
+
+.bg-danger {
+  --bs-bg-opacity: 1;
+  background-color: var(--bs-danger, var(--bs-bg-opacity)) !important;
+}
+
+.bg-info {
+  --bs-bg-opacity: 1;
+  background-color: rgba(var(--bs-info-rgb), var(--bs-bg-opacity)) !important;
+}
+
+.bg-dark {
+  --bs-bg-opacity: 1;
+  background-color: rgba(var(--bs-dark-rgb), var(--bs-bg-opacity)) !important;
+}
+
+.bg-white {
+  --bs-bg-opacity: 1;
+  background-color: rgba(var(--bs-white-rgb), .7) !important;
+}
+
+@media (min-width: 768px) {
+  .justify-content-md-between {
+    justify-content: space-between !important;
+  }
+
+  .m-md-0 {
+    margin: 0 !important;
+  }
+
+  .text-md-start {
+    text-align: left !important;
+  }
+}
+
+.m-auto {
+  margin: auto !important;
+}
+
+@media (min-width: 1200px) {
+  .fs-1 {
+    font-size: 4.4rem !important;
+  }
+
+  .fs-3 {
+    font-size: 2.6rem !important;
+  }
+
+  .fs-4 {
+    font-size: 1.5rem !important;
+  }
+}
+
+@keyframes animarImagen {
+  0% {
+    opacity: 0;
+    transform: translateX(-10rem);
+  }
+
+  50% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.header {
+  background-image: linear-gradient(to right, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url("/img/header.jpg");
+
+  background-position: 50%;
+  background-size: cover;
+  position: relative;
+}
+
+.header .header-guitarra {
+  display: none;
+}
+
+@media (min-width: 992px) {
+  .header .header-guitarra {
+    display: block;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    animation-duration: 1s;
+    animation-delay: 0s;
+    animation-timing-function: ease-in-out;
+    animation-name: animarImagen;
+    z-index: 10;
+  }
+}
+
+
+
+
+
+/* LOGIN */
+
+
+
+/* --- ANIMACIONES --- */
+@keyframes fadeInSlide {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulseBlue {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(0, 123, 255, 0.4);
+  }
+
+  70% {
+    transform: scale(1.05);
+    box-shadow: 0 0 0 15px rgba(0, 123, 255, 0);
+  }
+
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(0, 123, 255, 0);
+  }
+}
+
+
+
+
+.animate-fade-in {
+  animation: fadeInSlide 0.8s ease-out;
+}
+
+.animate-delayed {
+  animation: fadeInSlide 1s ease-out both;
+  animation-delay: 0.3s;
+}
+
+/* --- ESTILOS DE COMPONENTES --- */
+.bg-clinical {
+  background: radial-gradient(circle at top left, #ffffff 0%, var(--clinical-bg) 100%);
+}
+
+/* --- CONTENEDOR PRINCIPAL (EL SECRETO DEL CENTRADO) --- */
+.login-wrapper {
+  background: zradial-gradient(circle, #ffffff 0%, #e2e8f0 100%);
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+  height: auto;
+  padding-top: 2rem;
+  /* Ocupa toda la altura de la ventana */
+}
+
+
+.login-card {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 5px;
+  box-shadow: 0 25px 50px -12px rgba(0, 86, 179, 0.15);
+  border: 1px solid rgba(0, 123, 255, 0.1);
+  width: 100%;
+  transition: transform 0.3s ease;
+  /* Añadí esto para que el hover sea suave */
+}
+
+.login-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 30px 60px -12px rgba(50, 50, 93, 0.15);
+}
+
+@media (max-width: 992px) {
+  .login-card {
+    /* CLAVE: Cambiar height de 1000px a auto */
+    height: auto;
+
+    padding: 15px;
+    /* Un padding más equilibrado para móviles */
+    border-radius: 5px;
+    /* Bordes un poco menos pronunciados en móvil */
+    margin-bottom: 20px;
+    /* Espacio extra abajo para que no pegue al borde del navegador */
+  }
+
+  div .ext-dark {
+    font-size: 14px;
+  }
+
+}
+
+@media (max-width: 600px) {
+  .login-card {
+    /* CLAVE: Cambiar height de 1000px a auto */
+    height: auto;
+    padding: 10px;
+    /* Un padding más equilibrado para móviles */
+    border-radius: 8px;
+
+  }
+}
+
+/* --- ANIMACIÓN DE ENTRADA --- */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeInUp 0.7s cubic-bezier(0.19, 1, 0.22, 1) forwards;
+}
+
+.icon-pulse {
+  display: inline-block;
+  width: 70px;
+  height: 70px;
+  line-height: 70px;
+  background: rgba(0, 123, 255, 0.1);
+  border-radius: 50%;
+  animation: pulseBlue 3s infinite;
+  margin-right: 30px;
+}
+
+.hospital-label {
+  font-size: 0.7rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: var(--hospital-blue);
+  letter-spacing: 1px;
+  margin-left: 5px;
+}
+
+.form-control {
+  width: 100%;
+  padding: 14px 20px;
+  border: 2px solid #e1e8ed;
+  border-radius: 12px;
+  font-size: 1rem;
+  transition: var(--transition-smooth);
+}
+
+.border-start-0 {
+  border-left: 0 !important;
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: var(--hospital-blue);
+  background-color: #fff;
+  box-shadow: 0 0 0 5px rgba(0, 123, 255, 0.1);
+  transform: scale(1.01);
+}
+
+.btn-dark-clinical {
+  background-color: var(--text-main);
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: var(--transition-smooth);
+}
+
+.btn-dark-clinical:hover {
+  background-color: var(--hospital-blue);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0, 123, 255, 0.2);
+}
+
+.x-small {
+  font-size: 0.75rem;
+}
+
+.text-small {
+  font-size: 0.65rem;
+
+}
+
+.text-muted-light {
+  color: #94a3b8;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+
+
+
+
+/* CSSPARA POSIBLEMIGRACION */
+
+
+
+/* MENU */
+
+
+/* --- NAVEGACIÓN BASE (CENTRADA Y AJUSTABLE) --- */
+.nav-main {
+  position: fixed;
+  /* top: 5px; Tu margen superior */
+
+  /* EL SECRETO DEL CENTRADO CON MÁRGENES FIJOS */
+  /* left: 5px;  */
+  /* right: 5px; */
+  width: 100%;
+  /* 100% menos la suma de los márgenes (8px + 8px) */
+
+  height: 85px;
+  display: flex;
+  align-items: center;
+  z-index: 1000;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* ESTILO VISUAL */
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  /* Toque Pro: desenfoca el fondo de finanzas al pasar */
+  /* border-radius: 8px; */
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  /* Borde sutil para resaltar */
+
+  /* Eliminamos margin-left manual para que left/right hagan el trabajo */
+  margin: 0 auto;
+}
+
+.main-content {
+  /* Debe ser igual o mayor a la altura (height) de tu Navbar */
+  padding-top: 5px;
+  min-height: calc(100vh - 85px);
+  /* background-color: var(--bs-light); */
+}
+
+.nav-scrolled {
+  height: 70px;
+  background: transparent;
+  /* rgba(255, 255, 255, 0.85); */
+  backdrop-filter: blur(12px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  border-bottom: 1px solid rgba(0, 123, 255, 0.1);
+}
+
+
+
+
+
+/* --- LOGO --- */
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 1.4rem;
+  color: #4A4A4A;
+}
+
+/* --- DESKTOP LINKS & ANIMACIONES --- */
+.nav-menu-desktop {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+  align-items: center;
+}
+
+
+.nav-link-item {
+  text-decoration: none;
+  color: #4A4A4A;
+  font-weight: 600;
+  font-size: 0.90rem;
+  position: relative;
+  padding: 5px 5px;
+  transition: color 0.3s ease;
+}
+
+/* Animación de la línea inferior */
+.nav-link-item::after {
+  /* content: ''; */
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #007bff;
+  transition: width 0.3s cubic-bezier(0.65, 0.05, 0.36, 1);
+}
+
+.nav-link-item:hover {
+  color: #007bff;
+}
+
+.nav-link-item:hover::after,
+.nav-link-item.active::after {
+  width: 100%;
+}
+
+.nav-link-item.active {
+  color: #4A4A4A;
+}
+
+
+/* --- CONTENEDOR PADRE --- */
+.nav-item-container {
+  position: relative;
+  display: inline-block;
+}
+
+/* Flechita indicadora */
+.arrow {
+  font-size: 0.6rem;
+  margin-left: 5px;
+  transition: transform 0.3s ease;
+  display: inline-block;
+}
+
+/* --- EL SUBMENÚ (FLOTANTE) --- */
+.submenu-list {
+  position: absolute;
+  top: 100%;
+  /* Justo debajo del padding del padre */
+  left: 0;
+  background: #ffffff;
+  min-width: 180px;
+  list-style: none;
+  padding: 10px 0;
+  margin: 10px 0 0 0;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e2eefb;
+
+  /* Animación de entrada */
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: all 0.3s cubic-bezier(0.65, 0.05, 0.36, 1);
+  z-index: 1000;
+}
+
+/* --- ESTADO HOVER --- */
+.has-submenu:hover .submenu-list {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.has-submenu:hover .arrow {
+  transform: rotate(180deg);
+}
+
+/* --- LINKS DEL SUBMENÚ --- */
+.submenu-link {
+  display: block;
+  padding: 10px 20px;
+  text-decoration: none;
+  color: #64748b;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.submenu-link:hover {
+  background-color: #f0f7ff;
+  color: #007bff;
+  padding-left: 25px;
+  /* Efecto de desplazamiento */
+}
+
+/* ///////////////////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////////////////////////////
+/////////////////////////////////////////////////////////////////////////////////////////////////////// */
+
+
+
+
+/* MENU - Banking Style (Full Width Edition) */
+
+/* --- NAVEGACIÓN BASE (ANCHO COMPLETO) --- */
+.nav-main {
+  position: fixed;
+  width: 100%;
+  /* Ocupa todo el ancho de la ventana */
+  left: 0;
+  right: 0;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  z-index: 1000;
+  transition: all 0.4s ease-in-out;
+  background: #ffffff;
+  border-bottom: 2px solid #f1f5f9;
+}
+
+.main-content {
+  padding-top: 5px;
+  min-height: calc(100vh - 80px);
+}
+
+/* Efecto al hacer scroll */
+.nav-scrolled {
+  height: 70px;
+  background: #cecece;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-bottom: none;
+}
+
+.nav-scrolled .brand-text,
+.nav-scrolled .nav-scrolled .arrow {
+  color: #ffffff !important;
+}
+
+/* --- CONTENEDOR AJUSTADO A LOS BORDES --- */
+.nav-container {
+  width: 90%;
+  max-width: 100%;
+  /* Eliminamos el límite de 1300px para que llegue a los cantos */
+  margin: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 15px;
+  /* Pequeño respiro para que no pegue físicamente al monitor */
+}
+
+/* --- LOGO (FIJO) --- */
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: #003366;
+  flex-shrink: 0;
+  /* Evita que el logo se comprima al haber muchos menús */
+}
+
+.brand-text {
+  font-size: 1.3rem;
+  letter-spacing: 0.5px;
+}
+
+/* --- OPTIMIZACIÓN DE LINKS PARA MUCHOS MENÚS --- */
+.nav-menu-desktop {
+  display: flex;
+  list-style: none;
+  gap: 8px;
+  /* Espacio reducido entre menús para ganar espacio horizontal */
+  align-items: center;
+  flex-grow: 1;
+  /* Permite que el menú use el espacio disponible */
+  justify-content: flex-end;
+  /* Empuja los menús hacia la derecha */
+}
+
+
+
+.nav-link-item:hover {
+  background-color: #f0f7ff;
+  color: #0056b3;
+}
+
+/* --- SUBMENÚS --- */
+.submenu-list {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #ffffff;
+  min-width: 180px;
+  list-style: none;
+  padding: 10px 0;
+  margin-top: 2px;
+  border-radius: 8px;
+  box-shadow: 0 10px 25px rgba(0, 51, 102, 0.15);
+  border: 1px solid #e2eefb;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: all 0.2s ease;
+}
+
+.has-submenu:hover .submenu-list {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.submenu-link {
+  display: block;
+  padding: 8px 15px;
+  text-decoration: none;
+  color: #334155;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.submenu-link:hover {
+  background-color: #003366;
+  color: #ffffff !important;
+}
+
+/* --- PERFIL --- */
+.btn-nav-profile {
+  background: #f1f5f9;
+  width: 35px;
+  height: 35px;
+  display: flex !important;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50% !important;
+  color: #003366 !important;
+  margin-left: 5px;
+  flex-shrink: 0;
+}
+
+
+
+
+
+
+
+/* Evita el scroll horizontal en toda la aplicación */
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+/* Forzar que el main no crezca más allá del ancho de pantalla */
+main {
+  width: 100vw;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+/* Ajuste para los paneles de KR Estudios */
+.panel-custom {
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  max-width: 100% !important;
+  box-sizing: border-box;
+}
+
+/* Corrección para que las filas de Bootstrap no se salgan del borde */
+.row {
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
+/* Asegura que los contenedores de gráficas no empujen el ancho */
+.recharts-responsive-container {
+  max-width: 100% !important;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* --- BOTÓN PERFIL --- */
+.btn-nav-profile {
+  padding: 10px 22px;
+  border-radius: 50px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+
+  margin-top: 0px;
+  color: #198754;
+  border-bottom: none;
+  background: rgba(25, 135, 84, 0.05);
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: 700;
+
+}
+
+.btn-nav-profile:hover {
+  border: 1px solid #007bff;
+  box-shadow: 0 8px 15px rgba(0, 123, 255, 0.25);
+  transform: translateY(-2px);
+}
+
+/* --- MENÚ MÓVIL (SANDWICH) --- */
+.nav-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 6px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  z-index: 1100;
+}
+
+.nav-toggle .bar {
+  width: 28px;
+  height: 3px;
+  background: #007bff;
+  border-radius: 10px;
+  transition: 0.4s ease;
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 1250px) {
+  .nav-menu-desktop {
+    display: none;
+  }
+
+  .nav-toggle {
+    display: flex;
+  }
+
+  .nav-menu-mobile {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 80%;
+    max-width: 300px;
+    height: 100vh;
+
+    /* --- PALETA SANITARIA ACTUALIZADA --- */
+    background: rgba(240, 247, 255, 0.98);
+    /* Azul glacial muy suave */
+    backdrop-filter: blur(10px);
+    /* Efecto cristalino médico */
+    border-left: 2px solid #e2eefb;
+
+    display: flex;
+    flex-direction: column;
+    padding: 100px 40px;
+    gap: 25px;
+    box-shadow: -15px 0 35px rgba(0, 86, 179, 0.08);
+    transition: 0.6s cubic-bezier(0.77, 0.2, 0.05, 1);
+    z-index: 1050;
+  }
+
+  .nav-menu-mobile.open {
+    right: 0;
+  }
+
+  /* Estilo para los links dentro del menú móvil */
+  .nav-menu-mobile .mobile-link {
+    color: #2c3e50;
+    /* Azul medianoche (profesional) */
+    font-weight: 700;
+    font-size: 1.1rem;
+    text-decoration: none;
+    letter-spacing: 0.3px;
+    transition: all 0.3s ease;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(0, 123, 255, 0.1);
+  }
+
+  .mobile-link {
+    color: var(--bs-primary);
+  }
+
+  /* Estado activo/hover sanitario */
+  .nav-menu-mobile .mobile-link:hover,
+  .nav-menu-mobile .mobile-link.active {
+    color: #007bff;
+    /* Tu azul médico principal */
+    padding-left: 0px;
+    /* Micro-animación de desplazamiento */
+  }
+
+  /* Separador especial para el perfil */
+  .nav-menu-mobile .mobile-link.profile {
+    margin-top: 20px;
+    color: #198754;
+    /* Verde quirúrgico para destacar acción */
+    border-bottom: none;
+    background: rgba(25, 135, 84, 0.05);
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+  }
+
+  /* Animación del icono sandwich */
+  .nav-toggle.active .bar:nth-child(1) {
+    transform: translateY(9px) rotate(45deg);
+  }
+
+  .nav-toggle.active .bar:nth-child(2) {
+    opacity: 0;
+  }
+
+  .nav-toggle.active .bar:nth-child(3) {
+    transform: translateY(-9px) rotate(-45deg);
+  }
+}
+
+
+/* ENTRADAS */
+
+.input-group-custom {
+  position: relative;
+  /* Esto "encierra" al icono */
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+/* El icono debe estar posicionado respecto al padre */
+.input-group-custom svg,
+.input-group-custom i {
+  position: absolute;
+  z-index: 10;
+  /* El "right" ya lo controlas por props en el JS */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Contenedor principal del encabezado */
+.banco-header-section {
+  padding: 10px 15px;
+  border-left: 4px solid #fbfbfb;
+  /* Línea de acento azul BancoEstado */
+  margin-left: 5px;
+}
+
+/* Título Principal */
+.banco-title-main {
+  color: #ffffff;
+  /* Casi negro para legibilidad alta */
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  margin-bottom: 2px;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* Subtítulo descriptivo (opcional, pero le da el look de App) */
+.banco-subtitle {
+  color: #f7f7f7;
+  font-size: 0.85rem;
+  font-weight: 400;
+  margin: 0;
+}
+
+/* Ajuste para pantallas grandes */
+@media (min-width: 992px) {
+  .banco-header-section {
+    padding: 15px 25px;
+    margin-left: 0;
+  }
+
+  .banco-title-main {
+    font-size: 2rem;
+  }
+}
+
+
+
+
+
+/* Contenedor principal de la navegación */
+.banco-nav-header {
+  /* background: linear-gradient(to right, #ff6b00, #ff8c00); */
+  /* Naranja BancoEstado */
+  padding: 0px 0px;
+  display: flex;
+  align-items: center;
+  color: white;
+  position: sticky;
+  top: 0;
+  /* z-index: 1000; */
+}
+
+/* Botón volver (Flecha) */
+.banco-btn-back {
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 1.2rem;
+  margin-right: 15px;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+/* Título de la sección en la barra */
+.banco-nav-title {
+  font-size: 1.1rem;
+  font-weight: 200;
+  color: white;
+  margin: 0;
+}
+
+/* Ajuste para que la tarjeta no quede pegada al borde superior */
+.banco-card-header {
+  background: #fff;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  margin: 20px 15px;
+  /* Espaciado externo */
+}
+
+
+
+
+
+/* Estilo base (Móvil) */
+.banco-btn-cartolas {
+  width: 100%;
+  /* Ocupa todo el ancho en móviles */
+  background-color: #3b4cb8;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 25px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+  display: block;
+  margin: 0 auto;
+  /* Lo mantiene centrado si es más corto */
+}
+
+/* Ajuste para Tablet y Computador (Pantallas medianas y grandes) */
+@media (min-width: 768px) {
+  .banco-btn-cartolas {
+    width: auto;
+    /* Ya no ocupa el 100% */
+    min-width: 200px;
+    /* Le da un tamaño mínimo consistente */
+    max-width: 300px;
+    /* Evita que se alargue demasiado */
+    padding: 10px 40px;
+    /* Más espacio a los lados, menos alto */
+  }
+}
+
+.banco-btn-cartolas:hover {
+  background-color: #2d3a8c;
+  transform: translateY(-1px);
+  /* Efecto sutil de elevación */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Contenedor para alinear a la derecha con margen de app */
+.be-actions-container {
+  display: flex;
+  justify-content: flex-end;
+  padding: 0 10px;
+  margin-top: -10px;
+  /* Para que parezca que flota sobre la cabecera si es necesario */
+}
+
+/* Botón Principal Estilo BancoEstado */
+.be-main-button {
+  background-color: var(--bs-blue);
+  /* Naranja institucional */
+  color: white;
+  border: none;
+  border-radius: 30px;
+  /* Estilo píldora */
+  padding: 10px 25px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.3px;
+  box-shadow: 0 4px 12px rgba(255, 90, 0, 0.3);
+  /* Sombra de color */
+  transition: all 0.2s ease;
+  cursor: pointer;
+  outline: none;
+}
+
+.be-main-button:active {
+  transform: scale(0.96);
+  box-shadow: 0 2px 6px rgba(255, 90, 0, 0.2);
+}
+
+/* Estado Deshabilitado (Grisado bancario) */
+.be-main-button.be-disabled {
+  background-color: #e0e0e0;
+  color: #9e9e9e;
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+.be-button-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Icono dentro de un pequeño círculo para dar detalle */
+.be-icon-circle {
+  background: rgba(255, 255, 255, 0.2);
+  width: 14px;
+  height: 14px;
+  padding: 6px;
+  border-radius: 50%;
+  margin-right: 10px;
+  font-size: 0.75rem;
+}
+
+.be-disabled .be-icon-circle {
+  background: rgba(0, 0, 0, 0.05);
+}
+
+/* TABLE */
+
+/* --- ESTILOS DE TABLA RESPONSIVA --- */
+.table-container {
+  /* background: white; */
+  /* border-radius: 15px; */
+  /* padding: 5px; */
+  box-shadow: var(--bs-shadow-md);
+  margin-top: 0.5rem;
+  overflow: hidden;
+}
+
+@media (max-width: 500px) {
+  .table-container {
+    padding: 0px;
+  }
+}
+
+/* 1. El contenedor que hace la magia del scroll */
+.table-responsive-wrapper {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  /* Aquí es donde ocurre el scroll */
+  -webkit-overflow-scrolling: touch;
+  border-radius: 10px;
+}
+
+/* 2. La tabla dentro del wrapper */
+.table-responsive-custom {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 600px;
+  /* IMPORTANTE: Si la pantalla mide menos de 600px, aparecerá el scroll */
+}
+
+/* 3. Tus estilos de scroll (ahora sí se verán) */
+.table-responsive-wrapper::-webkit-scrollbar {
+  height: 6px;
+}
+
+.table-responsive-wrapper::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 10px;
+}
+
+/* 4. Tus estilos de celdas */
+.table-responsive-custom thead th {
+  background-color: #f8fafc;
+  /* Un gris muy, muy claro (casi blanco pero neutro) */
+  padding: 12px 15px;
+  font-weight: 500;
+  /* Bajamos el peso para que no compita con los datos */
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  border-bottom: 1px solid #e2e8f0;
+  /* Línea delgada y discreta */
+  color: #64748b;
+  /* Gris neutro */
+  white-space: nowrap;
+}
+
+.table-responsive-custom td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #eee;
+  white-space: nowrap;
+  /* Mantiene la tabla ancha para forzar el scroll */
+}
+
+thead {
+  border-radius: 0;
+}
+
+.table-responsive-custom tr {
+  background: #fff;
+}
+
+/* --- MAGIA PARA MÓVILES (Celulares y Tablets pequeñas) --- */
+@media (max-width: 878px) {
+  .table-responsive-custom {
+    min-width: 300px;
+  }
+
+  .table-responsive-custom thead {
+    display: none;
+    /* Escondemos los headers arriba */
+  }
+
+  .table-responsive-custom tr {
+    display: block;
+    margin-top: 5px;
+    margin-bottom: 1.5rem;
+    /* border: 1px solid var(--hospital-blue); */
+    border-radius: 10px;
+    padding: 3px;
+    background: #fff;
+  }
+
+  .table-responsive-custom td {
+    display: flex;
+    /* justify-content: space-between; */
+    align-items: center;
+    /* text-align: right; */
+    border-bottom: 1px solid #f1f1f1;
+    padding: 10px 5px;
+  }
+
+  .table-responsive-custom td::before {
+    content: attr(data-label);
+    font-weight: 500;
+    /* Reducimos de 800 a 500 para que sea menos agresivo */
+    text-transform: uppercase;
+    font-size: 0.65rem;
+    /* Un poco más pequeño para dar jerarquía */
+    color: #94a3b8;
+    /* Un gris azulado claro, muy sutil */
+    text-align: left;
+    display: block;
+    margin-bottom: 2px;
+    letter-spacing: 0.5px;
+    /* Un toque moderno */
+  }
+
+  .table-responsive-custom td:last-child {
+    border-bottom: none;
+    justify-content: center;
+    /* background: var(--clinical-bg); */
+    /* border-radius: 8px; */
+    margin-top: 10px;
+  }
+}
+
+@media (max-width: 768px) {
+
+  /* Hacemos que el cuerpo de la tabla sea un grid */
+  .table-responsive-custom tbody {
+    display: grid;
+    gap: 15px;
+    padding: -10px;
+  }
+
+
+
+  .table-responsive-custom tr {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 10px;
+    background: #fff;
+  }
+
+  /* Ocultamos los encabezados en móvil */
+  .table-responsive-custom thead {
+    display: none;
+  }
+}
+
+
+/* Contenedor del grupo de fecha */
+.fecha-header {
+  display: flex;
+  align-items: center;
+  color: #555e69;
+  /* Gris oscuro suave de BancoEstado */
+  font-size: 0.85rem;
+  font-weight: 400;
+  margin-bottom: 10px;
+  padding-top: 15px;
+}
+
+/* Estilo para la hora debajo del movimiento */
+.hora-detalle {
+  color: #94a3b8;
+  /* Gris más claro */
+  font-size: 0.78rem;
+  margin-top: 1.8px;
+  margin-left: 5px;
+  font-weight: 400;
+}
+
+/* Ajuste de padding para que parezca una lista de app móvil */
+@media (max-width: 878px) {
+  .movimiento-banco-wrapper {
+    width: 100%;
+    text-align: left;
+    border-bottom: none;
+  }
+}
+
+
+
+
+
+/* Contenedor principal */
+.table-container {
+  background: #f4f7f9;
+  padding: 0;
+  box-shadow: none;
+}
+
+/* En móviles y escritorio, queremos que parezca una lista de transacciones */
+@media (max-width: 878px) {
+  .table-responsive-custom {
+    min-width: 100%;
+  }
+
+  /* Agrupador de fecha (el encabezado pequeño) */
+  .fecha-grupo {
+    display: flex;
+    align-items: center;
+    padding: 15px 20px;
+    background: #f4f7f9;
+    color: #555;
+    font-size: 0.85rem;
+    font-weight: 400;
+  }
+
+  .table-responsive-custom tr {
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    border-bottom: 1px solid #edf2f7;
+    margin: 0;
+    padding: 15px 20px;
+    border-radius: 0;
+  }
+
+  /* Ocultar celdas que no sirven en esta vista */
+  .table-responsive-custom td {
+    display: flex;
+    /* justify-content: space-between; */
+    padding: 2px 0;
+    border: none;
+    white-space: normal;
+  }
+
+  /* Flecha a la derecha estilo iOS/Android */
+  .table-responsive-custom tr::after {
+    content: '〉';
+    position: absolute;
+    right: 5px;
+    top: 40%;
+    color: #cbd5e0;
+    font-size: 0.8rem;
+  }
+
+  /* Escondemos los labels de "data-label" porque la app de banco no los usa */
+  .table-responsive-custom td::before {
+    display: none !important;
+  }
+}
+
+
+/* Estilo específico para la descripción (Giro, TEF, etc) */
+.td-descripcion {
+  order: 1;
+  font-weight: 700;
+  color: #323842;
+  font-size: .9rem;
+  justify-content: flex-start !important;
+}
+
+/* Estilo para el Monto */
+.td-monto {
+  order: 2;
+  position: absolute;
+  right: 20px;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+/* Estilo para la hora/ubicación */
+.td-detalle {
+  order: 3;
+  color: #718096;
+  font-size: 0.7rem;
+  justify-content: flex-start !important;
+}
+
+/* Estilo para la hora/ubicación */
+.td-numero {
+  order: 3;
+  color: #848484;
+  font-size: 0.7rem;
+  justify-content: flex-start !important;
+}
+
+
+
+
+
+
+.banco-card-header {
+  background: #fff;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  /* Sombra muy suave */
+  margin: 15px;
+  font-family: 'Inter', 'Roboto', sans-serif;
+}
+
+.banco-label-top {
+  color: #1a202c;
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.banco-id-secondary {
+  color: #718096;
+  font-weight: 400;
+  margin-left: 5px;
+}
+
+.banco-monto-principal {
+  color: #1a202c;
+  font-size: 2rem;
+  /* Tamaño grande tipo el saldo de la app */
+  font-weight: 700;
+  margin: 8px 0 2px 0;
+}
+
+.banco-label-sub {
+  color: #718096;
+  font-size: 0.85rem;
+  margin-bottom: 16px;
+}
+
+.banco-divider {
+  border: 0;
+  border-top: 1px solid #edf2f7;
+  margin: 16px 0;
+}
+
+.banco-info-grid {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.banco-grid-label {
+  display: block;
+  color: #718096;
+  font-size: 0.85rem;
+  margin-bottom: 4px;
+}
+
+.banco-grid-value {
+  color: #1a202c;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+
+
+
+
+/* Contenedor de acciones debajo de la info principal */
+.banco-actions-container {
+  display: flex;
+  gap: 12px;
+  padding: 24px 24px 24px 24px;
+  /* Alineado con el padding de la tarjeta */
+  background: #fff;
+}
+
+/* Estilo base para botones secundarios */
+.banco-btn-secondary {
+  flex: 1;
+  /* Hacen que ocupen el mismo ancho */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border: 1px solid #e2e8f0;
+  transition: all 0.2s;
+  background: #fff;
+}
+
+/* Variación Editar (Azul sutil) */
+.banco-btn-secondary.edit {
+  color: #3b4cb8;
+  border-color: #3b4cb8;
+}
+
+.banco-btn-secondary.edit:hover {
+  background: #f0f2ff;
+}
+
+/* Variación Eliminar (Rojo suave) */
+.banco-btn-secondary.delete {
+  color: #e53e3e;
+  border-color: #feb2b2;
+}
+
+.banco-btn-secondary.delete:hover {
+  background: #fff5f5;
+}
+
+/* Ajuste para Tablet/PC: que no sean tan anchos */
+@media (min-width: 768px) {
+  .banco-actions-container {
+    justify-content: flex-start;
+  }
+
+  .banco-btn-secondary {
+    flex: none;
+    min-width: 160px;
+  }
+}
+
+
+/* Fila contenedora principal */
+/* Fila contenedora principal */
+.banco-filter-row {
+  display: flex;
+  flex-direction: column;
+  /* Móvil: una columna vertical */
+  gap: 16px;
+  padding: 10px 5px;
+  /* margin-bottom: 20px; */
+  width: 100%;
+}
+
+/* Contenedor de los botones */
+.banco-tabs-container {
+  display: flex;
+  background: #f0f2f5;
+  border-radius: 25px;
+  padding: 4px;
+
+  /* Habilitar scroll horizontal */
+  overflow-x: auto;
+  white-space: nowrap;
+  /* Evita que los botones salten a la siguiente línea */
+  gap: 4px;
+
+  /* Mejorar el scroll en móviles */
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+
+  /* Ocultar la barra de scroll para estética limpia */
+  scrollbar-width: none;
+  /* Firefox */
+  -ms-overflow-style: none;
+  /* IE/Edge */
+}
+
+/* Ocultar barra de scroll en Chrome, Safari y Opera */
+.banco-tabs-container::-webkit-scrollbar {
+  display: none;
+}
+
+.banco-tab-item {
+  flex: 0 0 auto;
+  /* Importante: impide que los botones se encojan */
+  scroll-snap-align: start;
+  border: none;
+  background: transparent;
+  padding: 8px 18px;
+  border-radius: 22px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #5f6368;
+  transition: all 0.2s ease;
+}
+
+.banco-tab-item.active {
+  background: #ffffff;
+  color: #3b4cb8;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.banco-tab-count {
+  font-weight: 400;
+  opacity: 0.8;
+  font-size: 0.75rem;
+}
+
+/* Estilo para el buscador */
+/* Contenedor del buscador para posicionar el icono si lo deseas */
+.banco-search-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+/* El input con estilo BancoEstado */
+.banco-input-search {
+  width: 100%;
+  background-color: #f2f2f2;
+  /* Gris claro característico */
+  border: 1px solid transparent;
+  border-radius: 25px;
+  /* Forma de píldora */
+  padding: 10px 20px 10px 45px;
+  /* Espacio extra a la izquierda para una lupa */
+  font-size: 0.9rem;
+  color: #333;
+  transition: all 0.3s ease;
+  outline: none;
+  height: 45px;
+}
+
+/* Efecto al hacer clic (Focus) */
+.banco-input-search:focus {
+  background-color: #ffffff;
+  border-color: #3b4cb8;
+  /* Azul institucional */
+  box-shadow: 0 4px 12px rgba(59, 76, 184, 0.1);
+}
+
+/* Estilo para el placeholder */
+.banco-input-search::placeholder {
+  color: #8e8e93;
+  font-weight: 400;
+}
+
+/* --- PANTALLAS GRANDES (2 COLUMNAS) --- */
+@media (min-width: 992px) {
+
+  /* xl de bootstrap */
+  .banco-filter-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    /* Dos columnas de igual tamaño */
+    align-items: center;
+    /* Alineación vertical perfecta */
+    gap: 0;
+    /* Controlamos el espacio internamente */
+  }
+
+  .banco-tabs-container {
+    justify-self: start;
+    /* Filtros pegados a la izquierda */
+    align-self: center;
+  }
+
+  .banco-search-wrapper {
+    justify-self: end;
+    /* Buscador pegado a la derecha */
+    width: 100%;
+    max-width: 400px;
+    /* Evita que el buscador sea gigante */
+  }
+}
+
+/* Ajustes para Pantallas Grandes (PC/Tablets) */
+@media (min-width: 768px) {
+  .banco-filter-row {
+    flex-direction: row;
+    /* Se pone en formato horizontal (como row de Bootstrap) */
+    align-items: center;
+    justify-content: space-between;
+    /* Tabs a la izquierda, Buscador a la derecha */
+  }
+
+  .banco-tabs-container {
+    align-self: center;
+    /* Centrado vertical en la fila */
+  }
+
+  .banco-tab-item {
+    padding: 8px 20px;
+    /* Más aire en pantallas grandes */
+    font-size: 0.85rem;
+    flex: none;
+    /* Que cada botón use solo el espacio necesario */
+  }
+
+  .banco-search-wrapper {
+    max-width: 350px;
+    /* El buscador no se estira infinitamente */
+  }
+}
+
+/* --- ESTILOS DE FORMULARIO BANCO ESTADO --- */
+
+
+
+/* --- FORMULARIO EVOLUCIÓN BANCA PRIVADA --- */
+
+.login-card {
+  border-radius: 28px !important;
+  border: 1px solid rgba(226, 238, 251, 0.5);
+  background: #ffffff;
+  transition: transform 0.3s ease;
+}
+
+/* Cabecera con degradado "Oro y Acero" */
+.cabecera-formulario {
+  background: linear-gradient(135deg, #002244 0%, #004488 100%) !important;
+  border-bottom: 4px solid #D4AF37;
+  /* Línea divisoria en oro */
+  padding: 2.5rem 1rem !important;
+  border-radius: 28px 28px 0 0;
+}
+
+.cabecera-formulario h2 {
+  color: rgb(255, 255, 255) !important;
+
+}
+
+/* Efecto de elevación en los Inputs al escribir */
+.form-group-banking input {
+  border: 2px solid #f1f5f9;
+  border-radius: 16px;
+  padding: 12px 18px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  background-color: #f8fafc;
+}
+
+.form-group-banking input:focus {
+  background-color: #ffffff;
+  border-color: #D4AF37;
+  /* Dorado al enfocar */
+  box-shadow: 0 10px 20px rgba(212, 175, 55, 0.1);
+  outline: none;
+  transform: translateY(-2px);
+}
+
+/* Botón "Confirmar" con efecto de brillo */
+.btn-banking-gold {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #D4AF37 0%, #B8860B 100%);
+  box-shadow: 0 8px 25px rgba(184, 134, 11, 0.3);
+  border-radius: 18px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+}
+
+.btn-banking-gold::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: rgba(255, 255, 255, 0.1);
+  transform: rotate(45deg);
+  transition: 0.5s;
+}
+
+.btn-banking-gold:hover::after {
+  left: 120%;
+}
+
+/* Botón "Confirmar" con efecto de brillo */
+.btn-banking-blue {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #002464 0%, #004488 100%);
+  box-shadow: 0 8px 25px rgba(0, 36, 100, 0.3);
+  border-radius: 18px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: white;
+}
+
+.btn-banking-blue::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: rgba(255, 255, 255, 0.1);
+  transform: rotate(45deg);
+  transition: 0.5s;
+}
+
+.btn-banking-blue:hover::after {
+  left: 120%;
+  color: white;
+}
+
+
+/* Botón Cancelar - Estilo Clean */
+.btn-banking-cancel {
+  border: 2px solid #e2e8f0;
+  color: #94a3b8;
+  border-radius: 18px;
+  background: transparent;
+  font-weight: 800;
+}
+
+.btn-banking-cancel:hover {
+  background: #fdf2f2;
+  color: #ef4444;
+  border-color: #fee2e2;
+}
+
+.gap-3 {
+  gap: 1rem !important;
+  /* Equivalente a 16px */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Contenedor Principal */
+.be-card-container {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  margin: 10px;
+  overflow: hidden;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  border: 1px solid #e0e0e0;
+}
+
+/* Cabecera con Azul Institucional */
+.be-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  background-color: #002464;
+  /* Azul BancoEstado */
+  color: white;
+}
+
+.be-id-pill {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.be-status-dot {
+  font-size: 0.7rem;
+  padding: 4px 10px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.2);
+  font-weight: 600;
+}
+
+.status-green {
+  color: #4caf50;
+  border: 1px solid #4caf50;
+}
+
+.status-orange {
+  color: #ff9800;
+  border: 1px solid #ff9800;
+}
+
+.status-blue {
+  color: #00bcd4;
+  border: 1px solid #00bcd4;
+}
+
+/* Cuerpo de la tarjeta */
+.be-body {
+  padding: 20px 16px;
+  text-align: center;
+}
+
+.be-label {
+  font-size: 0.65rem;
+  color: #666;
+  font-weight: 700;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.be-client-name {
+  font-size: 1.1rem;
+  color: #002464;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.be-balance-main {
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+.be-label-light {
+  font-size: 0.7rem;
+  color: #888;
+  display: block;
+}
+
+.be-amount-highlight {
+  font-size: 1.8rem;
+  color: #222;
+  margin: 0;
+  font-weight: 700;
+}
+
+/* Barra de progreso y footer */
+.be-footer {
+  padding: 16px;
+  background: #ffffff;
+}
+
+.be-progress-info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  color: #444;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.be-progress-bar-bg {
+  height: 8px;
+  background: #eee;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 15px;
+}
+
+.be-progress-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #ff5a00, #ff8a00);
+  /* Naranja BancoEstado */
+  transition: width 1s ease-in-out;
+}
+
+.be-quick-details {
+  border-top: 1px dashed #ddd;
+  padding-top: 12px;
+}
+
+.be-detail-item {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  color: #555;
+}
+
+.be-percentage {
+  color: #ff5a00;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* // cabecera */
+
+/* Contenedor del buscador */
+.buscador-contenedor {
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 5px;
+}
+
+/* El input propiamente dicho */
+.input-buscador {
+  padding: 8px 12px 8px 35px;
+  /* Espacio para el icono a la izquierda */
+  /* border-radius: 8px; */
+  border: 1px solid #e0e0e0;
+  font-size: 0.9rem;
+  outline: none;
+  transition: all 0.3s ease;
+  width: 350px;
+  background-color: #f8f9fa;
+}
+
+/* Efecto cuando haces clic para escribir */
+.input-buscador:focus {
+  border-color: #212529;
+  background-color: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  width: 450px;
+  /* Se expande un poco al escribir */
+}
+
+/* Icono de lupa (requiere Bootstrap Icons o FontAwesome) */
+.icono-busqueda {
+  position: absolute;
+  left: 12px;
+  color: #308ae4;
+  font-size: 0.9rem;
+  pointer-events: none;
+}
+
+/* Ajuste responsive para móviles */
+@media (max-width: 576px) {
+  .input-buscador {
+    width: 100%;
+  }
+
+  .input-buscador:focus {
+    width: 100%;
+  }
+}
+
+/* Reemplazo profesional para .card */
+.panel-custom {
+  /* background: #ffffff; */
+  border-radius: 10px;
+  /* border: 1px solid #edf2f7;   */
+  /* Un borde muy sutil */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  /* Sombra suave */
+  padding: 0;
+  height: 100%;
+  padding-bottom: 4rem;
+  /* margin: 4px;   */
+  transition: all 0.3s ease;
+}
+
+/* El contenedor que hará que la tabla tenga scroll */
+.tabla-scroll-area {
+  width: 100%;
+  overflow-x: auto;
+  /* Aquí forzamos el scroll horizontal */
+  margin-top: 1rem;
+  border-radius: 8px;
+}
+
+/* Forzar que la tabla sea ancha para que aparezca el scroll en móvil */
+.tabla-scroll-area table {
+  min-width: 800px;
+  /* Si la pantalla es menor a 800px, sale el scroll */
+  width: 100%;
+}
+
+/* TARGETAS ESTADO DE FILAS */
+/* Colores de fondo suaves (Alpha 0.1) */
+.bg-primary-light {
+  background-color: rgba(13, 110, 253, 0.1) !important;
+}
+
+.bg-warning-light {
+  background-color: rgba(255, 193, 7, 0.1) !important;
+}
+
+.bg-danger-light {
+  background-color: rgba(220, 53, 69, 0.1) !important;
+}
+
+/* Tipografía Responsiva */
+.card-stats h3 {
+  /* clamp(mínimo, preferido, máximo) */
+  font-size: clamp(0.2rem, 2vw, 1.75rem) !important;
+
+}
+
+.card-stats span {
+  font-size: clamp(0.6rem, 1vw, 0.8rem) !important;
+}
+
+/* Ajuste de iconos en pantallas pequeñas */
+@media (max-width: 576px) {
+  .icon-box {
+    width: 35px;
+    height: 35px;
+    font-size: 1rem;
+  }
+
+  .card-stats {
+    padding: 0.75rem !important;
+    /* Menos espacio interno en móvil */
+  }
+}
+
+
+/* Contenedor principal */
+.contenedor-botones {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  width: 100%;
+  /* Asegura que ocupe todo el espacio */
+  min-width: max-content;
+  /* OBLIGA al contenedor a expandirse según sus hijos */
+  align-content: center;
+
+}
+
+/* Opcional: Para que los botones no se deformen */
+.contenedor-botones button {
+  flex: 0 0 auto !important;
+  /* Prohíbe crecer, prohíbe encoger */
+  white-space: nowrap !important;
+  /* Prohíbe que el texto se parta */
+}
+
+
+
+
+
+
+
+
+/* Contenedor del Skeleton */
+.skeleton-card {
+  position: relative;
+  width: 100%;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  /* Para que el borde giratorio no se salga */
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  /* Tu animación de entrada suave */
+  animation: fadeInLoader 0.5s ease-out forwards;
+}
+
+/* El Borde que Gira */
+.skeleton-card::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: conic-gradient(transparent,
+      transparent,
+      transparent,
+      #1bbec0
+      /* Tu color Turquesa */
+    );
+  animation: rotateBorder 2s linear infinite;
+  z-index: 1;
+}
+
+/* Capa interna para ocultar el centro del degradado */
+.skeleton-card::after {
+  content: '';
+  position: absolute;
+  inset: 3px;
+  /* Grosor del borde */
+  background: white;
+  border-radius: 10px;
+  z-index: 2;
+}
+
+/* Contenido del Skeleton (Líneas de carga) */
+.skeleton-content {
+  position: relative;
+  z-index: 3;
+  /* Por encima del borde */
+}
+
+.skeleton-line {
+  height: 15px;
+  width: 100%;
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: skeletonShimmer 1.5s infinite;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+/* Animaciones */
+@keyframes rotateBorder {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes skeletonShimmer {
+  0% {
+    background-position: 200% 0;
+  }
+
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+@keyframes fadeInLoader {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+.container {
+  margin-top: 30px;
+  padding: 5px;
+}
+
+/* formulario boletas  */
+
+
+/* --- ESTILOS GENERALES Y CONTENEDORES --- */
+
+/* Contenedor principal del formulario */
+.form-boleta-container {
+  /* background: rgba(255, 255, 255, 0.7); */
+  border-radius: 16px;
+  /* Bordes redondeados modernos */
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+  /* Sombra muy suave */
+  max-width: 1000px;
+  margin: 20px auto;
+  /* border: 1px solid #f0f0f0; */
+}
+
+/* El título principal */
+.titulo-boleta {
+  font-family: 'Arial', sans-serif;
+  font-size: 2rem;
+  font-weight: 800;
+  color: #007bff;
+  /* El azul de tu título */
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+/* --- ESTILOS DE LOS INPUTS Y ETIQUETAS --- */
+
+/* Etiquetas de campo (Tramite, Monto, etc.) */
+.form-label-profesional {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #1B4F72;
+  /* Azul marino de tu marca */
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-bottom: 8px;
+  display: block;
+}
+
+/* Estilo unificado para inputs, selects y textareas */
+.form-control-profesional {
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 12px 15px;
+  font-size: 1rem;
+  color: #333;
+  background-color: #ffffff;
+  transition: all 0.3s ease;
+  width: 100%;
+}
+
+/* EFECTO AL HACER CLIC (FOCUS) - ¡Clave para lo profesional! */
+.form-control-profesional:focus {
+  border-color: #1bbec0;
+  /* Tu color turquesa */
+  box-shadow: 0 0 0 4px rgba(27, 190, 192, 0.1);
+  /* Brillo suave */
+  outline: none;
+}
+
+/* Placeholder (texto de ayuda) */
+.form-control-profesional::placeholder {
+  color: #a0a0a0;
+  font-weight: 300;
+}
+
+/* Estilo específico para el selector de fecha */
+.form-date-profesional {
+  position: relative;
+}
+
+/* --- ESTILOS DE LOS BOTONES --- */
+
+/* Botón "Añadir Otro Gasto" */
+.btn-add-gasto {
+  background-color: #ffffff;
+  border: 2px solid #1bbec0;
+  color: #1bbec0;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 10px 20px;
+  border-radius: 50px;
+  /* Estilo píldora */
+  transition: all 0.3s ease;
+}
+
+.btn-add-gasto:hover {
+  background-color: #1bbec0;
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(27, 190, 192, 0.2);
+}
+
+/* Botón "Cancelar" */
+.btn-cancelar-boleta {
+  background-color: #6c757d;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 25px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-cancelar-boleta:hover {
+  background-color: #5a6268;
+  transform: translateY(-2px);
+  /* Pequeña elevación */
+}
+
+/* Botón "Guardar Boleta" - ¡El más importante! */
+.btn-guardar-boleta {
+  background-color: #198754;
+  /* El verde de tu botón */
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 30px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(25, 135, 84, 0.15);
+  margin-left: 10px;
+}
+
+.btn-guardar-boleta:hover {
+  background-color: #157347;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(25, 135, 84, 0.25);
+}
+
+/* --- ESTILOS ESPECÍFICOS PARA MÓVIL --- */
+
+@media (max-width: 768px) {
+  .form-boleta-container {
+    padding: 0px;
+    margin: 5px;
+    border-radius: 12px;
+  }
+
+  .titulo-boleta {
+    font-size: 1.5rem;
+  }
+
+  /* En móvil, los campos ocupan todo el ancho y se apilan */
+  .form-control-profesional {
+    margin-bottom: 15px;
+  }
+
+  /* Los botones finales se apilan */
+  .btn-action-container {
+    flex-direction: column-reverse;
+    gap: 10px;
+    padding: 15px !important;
+  }
+
+  .btn-guardar-boleta,
+  .btn-cancelar-boleta {
+    width: 100%;
+    margin-left: 0px;
+
+  }
+}
+
+/* Bloque de cada ítem en el bucle */
+.item-gasto-row {
+  position: relative;
+  /* background: #fcfcfc; */
+  border: 1px solid #eef0f2;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+  animation: fadeInLoader 0.4s ease-out;
+}
+
+.item-gasto-row:hover {
+  border-color: #1bbec0;
+  background: #ffffff;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* Indicador de número de ítem */
+.item-number {
+  position: absolute;
+  top: -12px;
+  left: 20px;
+  background: #1B4F72;
+  color: white;
+  padding: 2px 12px;
+  border-radius: 20px;
+  font-size: 0.7rem;
+  font-weight: bold;
+}
+
+/* Botón eliminar mejorado */
+.btn-eliminar-fila {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff5f5;
+  color: #ff4d4d;
+  border: 1px solid #ffe3e3;
+  transition: all 0.2s ease;
+}
+
+.btn-eliminar-fila:hover {
+  background: #ff4d4d;
+  color: white;
+  transform: rotate(90deg);
+}
+
+/* Estilo para el botón de Añadir Gasto */
+.btn-add-gasto {
+  border: 2px dashed #1bbec0 !important;
+  background: rgba(27, 190, 192, 0.05) !important;
+  color: #1bbec0 !important;
+  font-weight: 700 !important;
+  width: 100%;
+  padding: 15px !important;
+  transition: all 0.3s ease !important;
+}
+
+.btn-add-gasto:hover {
+  background: #1bbec0 !important;
+  color: white !important;
+  border-style: solid !important;
+}
+
+
+
+/* // elimnar desde la tabla */
+
+/* Contenedor del grupo de botones */
+.transition-buttons {
+  display: flex;
+  align-items: center;
+  transition: all 0.3s ease-in-out;
+  display: none;
+}
+
+/* Estilo inicial del botón de eliminar (Invisible y desplazado a la derecha) */
+.btn-delete-file {
+  opacity: 0;
+  transform: translateX(10px);
+  transition: all 0.3s ease;
+  white-space: nowrap;
+  background-color: transparent;
+}
+
+/* Solo mostramos el texto 'Eliminar' en pantallas más anchas o si realmente quieres el texto */
+.text-delete {
+  display: none;
+}
+
+/* EFECTO HOVER */
+.parent-hover:hover .btn-delete-file {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Opcional: Si quieres que el texto aparezca también */
+.parent-hover:hover .text-delete {
+  display: inline;
+}
+
+/* Cambio de color al pasar sobre el de eliminar */
+.btn-delete-file:hover {
+  background-color: #fff1f0 !important;
+  color: #dc3545 !important;
+}
